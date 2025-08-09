@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url(https://www.codelikethewind.org/content/images/size/w1200/2022/05/hello_world.png);
+
+}
+
+.header {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    display: flex; 
+    align-items: center; 
+}
+
+.Navbar {
+    background-color: #68d67a;
+}
+
+.Navbar ul {
+
+    margin: 0px;
+    padding: 0px;
+    display: flex; 
+    justify-content: left; 
+    gap: 20px;
+}
+
+.Navbar button {
+    padding: 14px 16px;
+    color: rgb(187, 75, 75);
+    text-decoration: none;
+    gap: 20px;
+    
+}
+
+.Content {
+    padding: 20px;
+    background-color: white;
+    margin: 20px;
+    height: fit-content;
+    width: fit-content;
+    border: 2px solid black;
+
+}
+
+.Content h1 {
+    text-align: center;
+}
+
+.Footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

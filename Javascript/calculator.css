@@ -1,0 +1,26 @@
+
+
+.number{
+    display: flex;   
+    flex-direction: row;
+    gap: 20px;
+}
+
+.number button{
+    color: chocolate;
+    background-color: aliceblue;
+    height: 60px;
+    width: 60px;}
+    
+.symbols button{
+    color: chocolate;
+    background-color: aliceblue;
+    height: 60px;
+    width: 60px;
+}
+.symbols {
+    display: flex;   
+    align-items: center;
+    gap:20px;
+
+}
